@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6f0">
+<meta name="description" content="SoloFlow is a practical Notion CRM template for freelancers, independent consultants and solo business owners. Organize clients, leads, follow-ups, contact history and invoices in one calm workspace.">
+<meta property="og:title" content="SoloFlow — A calmer way to run your client work">
+<meta property="og:description" content="A practical Notion CRM template for independent work. Keep clients, follow-ups and invoices in one clear workspace.">
+<meta property="og:type" content="website">
+<title>SoloFlow — A calmer way to run your client work</title>
+<style>
+:root{
+  --bg:#f5f6f0;--paper:#fffefa;--ink:#15241e;--muted:#68776e;--green:#1f6049;--green-2:#2c795b;
+  --mint:#dcefe2;--lime:#d8f17a;--line:#e2e8df;--soft:#edf3ed;--dark:#102b23;--orange:#e7a46b;
+  --shadow:0 24px 70px rgba(18,48,36,.11);--radius:24px;--max:1180px;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin-inline:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#91b96d;box-shadow:0 0 0 5px rgba(145,185,109,.15)}
+/* navigation */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(245,246,240,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(216,225,216,.75)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:850;letter-spacing:-.05em}.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:900;box-shadow:0 7px 16px rgba(31,96,73,.18)}.nav-links{display:flex;align-items:center;gap:29px;color:#53645a;font-size:13px;font-weight:650}.nav-links a:not(.nav-cta):hover{color:var(--green)}.nav-cta,.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--green);color:white;padding:13px 20px;font-size:13px;font-weight:800;box-shadow:0 9px 20px rgba(31,96,73,.16);transition:transform .22s ease,box-shadow .22s ease,background .22s ease}.nav-cta:hover,.btn-primary:hover{transform:translateY(-2px);background:var(--green-2);box-shadow:0 14px 28px rgba(31,96,73,.22)}.menu-toggle{display:none;border:1px solid var(--line);background:var(--paper);width:42px;height:42px;border-radius:50%;color:var(--ink);cursor:pointer}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:82px 0 78px}.hero:before{content:"";position:absolute;z-index:-2;width:720px;height:720px;right:-190px;top:-250px;border-radius:50%;background:radial-gradient(circle,rgba(203,230,177,.62) 0,rgba(203,230,177,.2) 36%,transparent 70%)}.hero:after{content:"";position:absolute;z-index:-2;width:520px;height:520px;left:-330px;bottom:-280px;border-radius:50%;background:radial-gradient(circle,rgba(219,239,226,.9),transparent 68%)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.hero-copy{max-width:560px}.hero h1{font-size:clamp(48px,6vw,76px);line-height:.99;letter-spacing:-.075em;margin:22px 0 22px;font-weight:850}.hero h1 .accent{color:var(--green);position:relative;white-space:nowrap}.hero h1 .accent:after{content:"";position:absolute;left:0;right:4%;height:10px;bottom:-8px;border-radius:100%;background:var(--lime);opacity:.72;z-index:-1;transform:rotate(-1.5deg)}.hero-lead{max-width:525px;color:var(--muted);font-size:17px;line-height:1.8;margin:0}.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 0}.chip{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #dce5da;background:rgba(255,255,250,.65);border-radius:999px;color:#53645a;font-size:11px;font-weight:700}.chip svg{width:13px;height:13px;color:var(--green)}.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:30px}.btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #cbd7cc;background:rgba(255,255,250,.66);color:var(--ink);border-radius:999px;padding:12px 19px;font-size:13px;font-weight:800;transition:all .2s ease}.btn-secondary:hover{transform:translateY(-2px);border-color:var(--green);background:#fff}.hero-note{margin-top:17px;color:#849188;font-size:12px}.hero-note strong{color:var(--green)}
+/* interactive preview */
+.demo-shell{position:relative;max-width:550px;margin-left:auto;padding:17px;border:1px solid rgba(255,255,255,.9);border-radius:30px;background:rgba(255,255,252,.72);box-shadow:var(--shadow);transform:rotate(1deg);transition:transform .45s cubic-bezier(.2,.8,.2,1)}.demo-shell:hover{transform:rotate(0) translateY(-4px)}.demo-shell:before{content:"";position:absolute;inset:-15px -18px 22px 22px;border:1px solid rgba(31,96,73,.12);border-radius:34px;z-index:-1}.demo-window{overflow:hidden;border:1px solid #e5ebe3;border-radius:20px;background:#fff}.demo-top{height:49px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid #edf1eb;color:#819087;font-size:11px}.window-dots{display:flex;gap:5px}.window-dots i{width:6px;height:6px;border-radius:50%;background:#c6d1c8}.demo-top-right{display:flex;align-items:center;gap:7px}.demo-live{width:6px;height:6px;border-radius:50%;background:#70aa70}.demo-body{padding:21px}.demo-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.demo-heading h3{font-size:21px;letter-spacing:-.04em;margin:0}.demo-heading p{font-size:11px;color:#8b978f;margin:4px 0 0}.demo-label{padding:5px 9px;border-radius:8px;background:#f1f6ed;color:#567452;font-size:9px;font-weight:800;white-space:nowrap}.demo-tabs{display:flex;gap:5px;padding:5px;background:#f2f5f0;border-radius:12px;margin:19px 0 15px}.demo-tab{flex:1;border:0;border-radius:8px;background:transparent;padding:8px 7px;color:#748178;font-size:10px;font-weight:750;cursor:pointer;transition:all .2s}.demo-tab[aria-selected="true"]{background:white;color:var(--green);box-shadow:0 2px 8px rgba(25,50,35,.08)}.demo-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.demo-stat{padding:12px;border:1px solid #edf1e9;background:#fbfcf8;border-radius:13px}.demo-stat strong{display:block;color:var(--green);font-size:23px;line-height:1.2;letter-spacing:-.04em}.demo-stat span{font-size:9px;color:#7e8b81}.demo-list-head{display:flex;justify-content:space-between;align-items:center;margin:18px 0 6px;font-size:11px;font-weight:800}.demo-list-head span{font-size:9px;color:#9aa49b;font-weight:600}.demo-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #edf1eb}.demo-person{display:flex;align-items:center;gap:9px;min-width:0}.avatar{width:28px;height:28px;flex:0 0 28px;border-radius:10px;display:grid;place-items:center;background:#eaf2e9;color:#3f7355;font-size:9px;font-weight:850}.demo-person strong{display:block;font-size:10px}.demo-person small{display:block;color:#929d94;font-size:9px}.demo-status{font-size:9px;font-weight:750;color:#4d7656;background:#eff6ed;border-radius:99px;padding:5px 8px;white-space:nowrap}.demo-panel[hidden]{display:none}.demo-foot{display:flex;align-items:center;justify-content:space-between;padding:13px 20px;background:#f8faf6;border-top:1px solid #edf1eb;color:#829087;font-size:9px}.demo-foot strong{color:var(--green)}.float-note{position:absolute;right:-24px;bottom:35px;display:flex;align-items:center;gap:9px;padding:12px 14px;border:1px solid #e5eadf;border-radius:15px;background:#fff;box-shadow:0 14px 35px rgba(18,48,36,.12);font-size:10px;font-weight:800;animation:float 5s ease-in-out infinite}.float-icon{width:27px;height:27px;border-radius:9px;background:#eaf4df;color:#3c754f;display:grid;place-items:center}.float-note small{display:block;color:#8a958d;font-weight:500}.float-note b{display:block;color:#345e46}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+/* proof strip */
+.proof-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,250,.55)}.proof-items{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:22px 0}.proof-item{display:flex;align-items:center;justify-content:center;gap:9px;color:#617168;font-size:11px;font-weight:750}.proof-item svg{width:17px;height:17px;color:var(--green)}
+/* sections */
+.section{padding:104px 0}.section-paper{background:var(--paper)}.section-dark{background:var(--dark);color:#f6f8f2}.section-head{max-width:680px;margin:0 auto 48px;text-align:center}.section-head h2{font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.065em;margin:18px 0 14px}.section-head p{color:var(--muted);font-size:15px;line-height:1.8;margin:0}.section-dark .section-head p{color:#b6c8bc}.section-dark .eyebrow{color:#b5d6a2}.section-dark .eyebrow:before{background:var(--lime)}
+/* screenshot gallery */
+.gallery-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:19px;align-items:stretch}.gallery-main,.gallery-stack{min-width:0}.shot-card{position:relative;overflow:hidden;cursor:zoom-in;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 15px 45px rgba(21,54,37,.07)}.shot-image{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.8,.2,1)}.shot-card:hover .shot-image{transform:scale(1.035)}.shot-main{height:390px}.shot-main .shot-image{object-position:top left}.gallery-stack{display:grid;grid-template-rows:1fr 1fr;gap:19px}.shot-small{height:185px}.shot-small .shot-image{object-position:top left}.shot-caption{position:absolute;left:15px;right:15px;bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px;border:1px solid rgba(255,255,255,.72);border-radius:13px;background:rgba(255,255,252,.92);backdrop-filter:blur(12px);box-shadow:0 8px 25px rgba(20,40,28,.08)}.shot-caption strong{display:block;font-size:11px}.shot-caption small{display:block;color:#7e8b82;font-size:9px}.view-shot{width:31px;height:31px;flex:0 0 31px;border:0;border-radius:50%;background:var(--green);color:white;display:grid;place-items:center;cursor:pointer;transition:transform .2s}.view-shot:hover{transform:scale(1.08)}.gallery-foot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:22px;color:#819087;font-size:11px}.gallery-foot strong{color:var(--green)}
+/* feature bento */
+.feature-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.feature-card{position:relative;overflow:hidden;min-height:210px;padding:25px;border:1px solid var(--line);border-radius:21px;background:#fff}.feature-card:nth-child(1),.feature-card:nth-child(4){grid-column:span 7}.feature-card:nth-child(2),.feature-card:nth-child(3),.feature-card:nth-child(5),.feature-card:nth-child(6){grid-column:span 5}.feature-card:nth-child(1){background:linear-gradient(135deg,#f2f8ed,#fff 72%)}.feature-card:nth-child(4){background:linear-gradient(135deg,#f1f5ed,#fff 72%)}.feature-icon{width:40px;height:40px;border-radius:13px;background:#e8f1e6;color:var(--green);display:grid;place-items:center;margin-bottom:19px}.feature-icon svg{width:20px;height:20px}.feature-card h3{font-size:18px;letter-spacing:-.035em;margin:0 0 7px}.feature-card p{max-width:420px;color:var(--muted);font-size:12px;line-height:1.75;margin:0}.feature-index{position:absolute;right:22px;top:21px;color:#b3beb5;font-size:10px;font-weight:800;letter-spacing:.1em}
+/* audience and steps */
+.split-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.split-copy h2{font-size:clamp(32px,4vw,48px);line-height:1.06;letter-spacing:-.065em;margin:17px 0}.split-copy p{color:var(--muted);font-size:14px;line-height:1.85}.audience-list{display:grid;grid-template-columns:1fr 1fr;gap:11px}.audience-item{display:flex;align-items:center;gap:12px;padding:17px;border:1px solid var(--line);border-radius:15px;background:#fff;font-size:12px;font-weight:750}.audience-item span{width:30px;height:30px;border-radius:10px;background:#edf4e9;color:var(--green);display:grid;place-items:center}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step-card{position:relative;padding:25px;border:1px solid #e3eae1;border-radius:20px;background:#fff}.step-no{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:12px;background:var(--dark);color:var(--lime);font-size:11px;font-weight:850}.step-card h3{font-size:18px;letter-spacing:-.04em;margin:20px 0 8px}.step-card p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}.step-arrow{position:absolute;right:22px;top:31px;color:#a9b7ab;font-size:17px}
+/* pricing */
+.pricing-wrap{display:grid;grid-template-columns:1fr .9fr;gap:55px;align-items:center}.pricing-copy h2{font-size:clamp(36px,4.5vw,56px);line-height:1.02;letter-spacing:-.07em;margin:18px 0}.pricing-copy p{max-width:460px;color:#bdcbc0;font-size:14px;line-height:1.8}.included-list{display:grid;grid-template-columns:1fr 1fr;gap:11px 20px;margin-top:27px}.included-list span{display:flex;align-items:center;gap:8px;color:#e2ece2;font-size:11px}.included-list i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:rgba(216,241,122,.15);color:var(--lime);font-style:normal;font-size:11px}.price-card{padding:32px;border:1px solid rgba(255,255,255,.15);border-radius:24px;background:linear-gradient(145deg,#fffefa,#f4f8ee);color:var(--ink);box-shadow:0 25px 70px rgba(0,0,0,.16)}.price-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.price-card-top span:first-child{color:var(--green);font-size:10px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}.launch-pill{padding:6px 9px;border-radius:99px;background:#eaf3df;color:#567448;font-size:9px;font-weight:800}.price-amount{font-size:66px;font-weight:880;letter-spacing:-.075em;line-height:1;margin:25px 0 6px}.price-amount small{font-size:12px;letter-spacing:0;font-weight:600;color:#7d8a80}.price-sub{font-size:11px;color:#7b887e}.price-divider{height:1px;background:#e7ece4;margin:23px 0}.price-card ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:11px}.price-card li{display:flex;gap:10px;align-items:flex-start;font-size:11px;color:#53645a}.price-card li:before{content:"✓";color:var(--green);font-weight:900}.price-card .btn-primary{width:100%;padding:15px}.price-foot{margin:13px 0 0;text-align:center;color:#89968c;font-size:9px;line-height:1.6}
+/* faq */
+.faq-wrap{max-width:800px;margin:auto}.faq-item{border-bottom:1px solid var(--line)}.faq-item:first-child{border-top:1px solid var(--line)}.faq-item summary{position:relative;list-style:none;padding:22px 48px 22px 0;font-size:14px;font-weight:800;cursor:pointer}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";position:absolute;right:4px;top:16px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#edf3ea;color:var(--green);font-size:18px;font-weight:500;transition:transform .2s}.faq-item[open] summary:after{content:"−";transform:rotate(180deg)}.faq-item p{max-width:700px;color:var(--muted);font-size:12px;line-height:1.8;margin:0;padding:0 35px 20px 0}
+/* final CTA/footer */
+.final-cta{position:relative;overflow:hidden;margin:0 22px 22px;padding:68px 22px;border-radius:28px;background:linear-gradient(120deg,#1b5a43,#153d31 70%,#102d24);color:white;text-align:center}.final-cta:before,.final-cta:after{content:"";position:absolute;border:1px solid rgba(216,241,122,.2);border-radius:50%;pointer-events:none}.final-cta:before{width:430px;height:430px;left:-160px;top:-270px}.final-cta:after{width:540px;height:540px;right:-170px;bottom:-390px}.final-cta h2{position:relative;font-size:clamp(32px,4.5vw,52px);letter-spacing:-.065em;line-height:1.05;margin:0 0 13px}.final-cta p{position:relative;color:#c8d9ce;font-size:13px;margin:0}.final-cta .btn-light{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:25px;padding:13px 21px;border-radius:999px;background:#f7f9f2;color:var(--green);font-size:12px;font-weight:850;transition:transform .2s}.final-cta .btn-light:hover{transform:translateY(-2px)}.footer{padding:28px 0 35px}.footer-main{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:850;letter-spacing:-.04em}.footer-brand .brand-mark{width:27px;height:27px;border-radius:9px;font-size:14px}.footer-note{margin-top:7px;color:#89958d;font-size:10px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;color:#627268;font-size:10px}.footer-links a:hover{color:var(--green)}
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(10,25,19,.78);backdrop-filter:blur(9px)}.lightbox.is-open{display:flex}.lightbox-panel{position:relative;width:min(1100px,100%);max-height:90vh;padding:14px;border-radius:20px;background:#fff;box-shadow:0 35px 100px rgba(0,0,0,.35)}.lightbox-image{display:block;width:100%;max-height:calc(90vh - 70px);object-fit:contain;border-radius:11px;background:#f7f8f4}.lightbox-close{position:absolute;top:-14px;right:-14px;width:38px;height:38px;border:0;border-radius:50%;background:#fff;color:var(--ink);font-size:20px;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.2)}.lightbox-caption{padding:9px 5px 0;color:#69776e;font-size:11px}
+/* reveal and responsive */
+.js-ready .reveal{opacity:.94;transform:translateY(10px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.2,1)}.js-ready .reveal.is-visible{opacity:1;transform:none}.js-ready .reveal-delay-1{transition-delay:.08s}.js-ready .reveal-delay-2{transition-delay:.16s}.js-ready .reveal-delay-3{transition-delay:.24s}
+@media(max-width:900px){.hero{padding:62px 0}.hero-grid{gap:34px}.hero h1{font-size:clamp(46px,7vw,64px)}.split-grid{gap:35px}.pricing-wrap{gap:30px}.section{padding:82px 0}}
+@media(max-width:720px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:66px}.menu-toggle{display:grid;place-items:center}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:rgba(250,251,246,.98);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(22,44,31,.08);align-items:stretch;gap:0}.nav-links.is-open{display:flex;flex-direction:column}.nav-links a{padding:12px 0;border-bottom:1px solid #edf1eb}.nav-links .nav-cta{margin-top:12px;border:0;padding:13px}.hero-grid{grid-template-columns:1fr;gap:42px}.hero{padding:55px 0 60px}.hero h1{font-size:clamp(45px,12vw,64px)}.hero-lead{font-size:15px}.demo-shell{margin:0 auto;width:min(100%,550px);transform:none}.float-note{right:-4px;bottom:20px}.proof-items{grid-template-columns:1fr 1fr;gap:15px}.proof-item{justify-content:flex-start}.gallery-grid{grid-template-columns:1fr}.shot-main{height:300px}.gallery-stack{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.shot-small{height:170px}.gallery-foot{display:block;line-height:1.8}.feature-card:nth-child(n){grid-column:span 6}.split-grid,.pricing-wrap{grid-template-columns:1fr}.split-grid{gap:28px}.steps-grid{grid-template-columns:1fr}.step-card{min-height:170px}.pricing-copy{max-width:600px}.included-list{max-width:600px}.price-card{max-width:540px;width:100%;margin:auto}.section{padding:72px 0}.final-cta{margin:0 12px 12px;padding:56px 20px}.footer-main{align-items:flex-start;flex-direction:column}.footer-links{gap:15px}}
+@media(max-width:480px){.hero-actions{align-items:stretch;flex-direction:column}.hero-actions a{width:100%}.demo-body{padding:16px}.demo-stat{padding:10px}.demo-stat strong{font-size:20px}.float-note{position:relative;right:auto;bottom:auto;margin:-7px 0 0 auto;width:max-content}.proof-items{gap:13px}.proof-item{font-size:10px}.shot-main{height:230px}.gallery-stack{grid-template-columns:1fr}.shot-small{height:190px}.feature-grid{grid-template-columns:1fr}.feature-card:nth-child(n){grid-column:span 1;min-height:180px}.audience-list{grid-template-columns:1fr}.included-list{grid-template-columns:1fr}.price-card{padding:25px}.price-amount{font-size:58px}.lightbox{padding:12px}.lightbox-panel{padding:8px}.lightbox-close{top:-10px;right:-6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="SoloFlow home"><span class="brand-mark">S</span><span>SoloFlow</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#product">The workspace</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+      <a class="nav-cta" href="mailto:abhgell@gmail.com?subject=SoloFlow%20CRM%20launch%20access">Get launch updates <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">A calmer client system for one</div>
+        <h1>Run your client work.<br><span class="accent">Keep the next step</span> clear.</h1>
+        <p class="hero-lead">SoloFlow is a practical Notion CRM template for freelancers, independent consultants, and solo business owners. Keep client details, leads, follow-ups, contact history, and invoices in one organized workspace.</p>
+        <div class="hero-chips">
+          <span class="chip"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 3.5h8l4 4v9H4z"/><path d="M12 3.5v4h4M7 11h6M7 14h6"/></svg>Notion template</span>
+          <span class="chip"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.7 1.8"/></svg>One-time purchase</span>
+          <span class="chip"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h14M5 3h10M5 9v8h10V9"/></svg>Built for solo work</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#product">Explore the workspace <span aria-hidden="true">↗</span></a>
+          <a class="btn-secondary" href="#features">See what's included <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note">Planned launch price: <strong>US$19 one-time</strong> · No recurring subscription</p>
+      </div>
+      <div class="demo-shell reveal reveal-delay-2" aria-label="Interactive illustrative SoloFlow preview">
+        <div class="demo-window">
+          <div class="demo-top"><div class="window-dots"><i></i><i></i><i></i></div><div class="demo-top-right"><span class="demo-live"></span> SoloFlow / Client workspace</div></div>
+          <div class="demo-body">
+            <div class="demo-heading"><div><h3>Your client overview</h3><p>A clear view of what needs your attention</p></div><span class="demo-label">INTERACTIVE DEMO</span></div>
+            <div class="demo-tabs" role="tablist" aria-label="Preview sections">
+              <button class="demo-tab" type="button" role="tab" aria-selected="true" data-view="overview">Overview</button>
+              <button class="demo-tab" type="button" role="tab" aria-selected="false" data-view="followups">Follow-ups</button>
+              <button class="demo-tab" type="button" role="tab" aria-selected="false" data-view="invoices">Invoices</button>
+            </div>
+            <div class="demo-panel" id="panel-overview" role="tabpanel">
+              <div class="demo-stats"><div class="demo-stat"><strong>08</strong><span>Active clients</span></div><div class="demo-stat"><strong>03</strong><span>Follow-ups due</span></div><div class="demo-stat"><strong>02</strong><span>Invoices open</span></div></div>
+              <div class="demo-list-head">Next actions <span>THIS WEEK</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">JD</span><span><strong>Jordan Davis</strong><small>Send proposal follow-up</small></span></div><span class="demo-status">Today</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small>Check invoice status</small></span></div><span class="demo-status">Tomorrow</span></div>
+            </div>
+            <div class="demo-panel" id="panel-followups" role="tabpanel" hidden>
+              <div class="demo-stats"><div class="demo-stat"><strong>03</strong><span>Due soon</span></div><div class="demo-stat"><strong>01</strong><span>Overdue</span></div><div class="demo-stat"><strong>06</strong><span>Scheduled</span></div></div>
+              <div class="demo-list-head">Follow-up queue <span>BY NEXT ACTION</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">JD</span><span><strong>Jordan Davis</strong><small>Send proposal follow-up</small></span></div><span class="demo-status">Today</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">SK</span><span><strong>Sam Kim</strong><small>Prepare kickoff notes</small></span></div><span class="demo-status">Friday</span></div>
+            </div>
+            <div class="demo-panel" id="panel-invoices" role="tabpanel" hidden>
+              <div class="demo-stats"><div class="demo-stat"><strong>02</strong><span>Open invoices</span></div><div class="demo-stat"><strong>05</strong><span>Paid</span></div><div class="demo-stat"><strong>01</strong><span>In progress</span></div></div>
+              <div class="demo-list-head">Payment overview <span>STATUS TRACKING</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small>Website refresh · $480</small></span></div><span class="demo-status">In progress</span></div>
+              <div class="demo-row"><div class="demo-person"><span class="avatar">JD</span><span><strong>Jordan Davis</strong><small>Consulting · $320</small></span></div><span class="demo-status">Paid</span></div>
+            </div>
+          </div>
+          <div class="demo-foot"><span>Illustrative preview · Sample data</span><strong>Made for independent work ↗</strong></div>
+        </div>
+        <div class="float-note"><span class="float-icon">✓</span><span><b>Next step, visible.</b><small>Less searching. More clarity.</small></span></div>
+      </div>
+    </div>
+  </section>
+  <section class="proof-strip" aria-label="Product highlights"><div class="wrap proof-items">
+    <div class="proof-item"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h12v12H4zM7 7h6M7 10h6M7 13h3"/></svg>Client details in one place</div>
+    <div class="proof-item"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l3 2"/></svg>Follow-ups you can see</div>
+    <div class="proof-item"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 5h14v10H3zM6 8h8M6 11h5"/></svg>Invoices easier to track</div>
+    <div class="proof-item"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 3h12v14H4zM7 7h6M7 10h6M7 13h4"/></svg>Built inside Notion</div>
+  </div></section>
+
+  <section class="section section-paper" id="product">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">A closer look</div><h2>See the workspace before you decide.</h2><p>These are views from the SoloFlow Notion workspace. Select any image to open a larger preview.</p></div>
+      <div class="gallery-grid">
+        <div class="gallery-main reveal">
+          <div class="shot-card shot-main"><img class="shot-image" src="assets/dashboard.webp" alt="SoloFlow CRM dashboard in Notion showing quick access and overdue follow-ups" loading="lazy"><div class="shot-caption"><span><strong>CRM dashboard</strong><small>A quick view of the work that needs attention</small></span><button class="view-shot" type="button" data-image="assets/dashboard.webp" data-caption="CRM dashboard — a quick view of the work that needs attention" aria-label="Enlarge CRM dashboard screenshot">↗</button></div></div>
+        </div>
+        <div class="gallery-stack">
+          <div class="shot-card shot-small reveal reveal-delay-1"><img class="shot-image" src="assets/workspace.webp" alt="SoloFlow client workspace in Notion with quick access and follow-up views" loading="lazy"><div class="shot-caption"><span><strong>Client workspace</strong><small>Keep the next action close</small></span><button class="view-shot" type="button" data-image="assets/workspace.webp" data-caption="Client workspace — keep the next action close" aria-label="Enlarge client workspace screenshot">↗</button></div></div>
+          <div class="shot-card shot-small reveal reveal-delay-2"><img class="shot-image" src="assets/invoices.webp" alt="SoloFlow invoice and payment tracking section in Notion" loading="lazy"><div class="shot-caption"><span><strong>Invoice tracking</strong><small>Keep payment status visible</small></span><button class="view-shot" type="button" data-image="assets/invoices.webp" data-caption="Invoice tracking — keep payment status visible" aria-label="Enlarge invoice tracking screenshot">↗</button></div></div>
+        </div>
+      </div>
+      <div class="gallery-foot"><span><strong>Real workspace views.</strong> The product is a Notion template, not a standalone software app.</span><span>Click a preview to enlarge ↗</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">What's included</div><h2>The essentials, without the extra layers.</h2><p>SoloFlow brings the small but important parts of client work into one practical system.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><span class="feature-index">01 / CLIENTS</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.4-3.3 2.3-5 5.5-5s5.1 1.7 5.5 5M17 7.5a2.6 2.6 0 0 1 0 5.1M17 15c2.2.2 3.4 1.5 3.6 4"/></svg></div><h3>Client management</h3><p>Keep client details, working notes, and important information together in one central database.</p></article>
+        <article class="feature-card reveal reveal-delay-1"><span class="feature-index">02 / PIPELINE</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></svg></div><h3>Lead tracking</h3><p>Track lead status and priority as opportunities move from first contact to paid work.</p></article>
+        <article class="feature-card reveal reveal-delay-2"><span class="feature-index">03 / NEXT ACTIONS</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Follow-up management</h3><p>Record the next action and follow-up date so important conversations are easier to pick up.</p></article>
+        <article class="feature-card reveal"><span class="feature-index">04 / HISTORY</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg></div><h3>Contact history</h3><p>Keep a record of conversations and client interactions, so context does not disappear between messages.</p></article>
+        <article class="feature-card reveal reveal-delay-1"><span class="feature-index">05 / PAYMENTS</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 9h17M7 14h4"/></svg></div><h3>Invoice & payment tracking</h3><p>Organize invoice amounts, due dates, and payment status in one place.</p></article>
+        <article class="feature-card reveal reveal-delay-2"><span class="feature-index">06 / OVERVIEW</span><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="4" rx="1.5"/><rect x="13" y="10" width="7" height="10" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/></svg></div><h3>CRM dashboard & weekly review</h3><p>Get a clearer overview of client work and use a weekly view to decide what needs attention.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="who">
+    <div class="wrap split-grid">
+      <div class="split-copy reveal"><div class="eyebrow">Who it's for</div><h2>Made for people who manage the work themselves.</h2><p>SoloFlow is designed for independent professionals who need a little structure around clients and sales activity, without taking on a complicated team platform.</p></div>
+      <div class="audience-list reveal reveal-delay-1">
+        <div class="audience-item"><span>✳</span>Freelancers</div><div class="audience-item"><span>⌁</span>Independent consultants</div><div class="audience-item"><span>↗</span>Solo business owners</div><div class="audience-item"><span>◎</span>Online service providers</div><div class="audience-item"><span>＋</span>Independent professionals</div><div class="audience-item"><span>▤</span>People managing multiple clients</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">How it works</div><h2>Set it up once. Use it as work moves.</h2><p>A straightforward start inside your own Notion account.</p></div>
+      <div class="steps-grid">
+        <article class="step-card reveal"><span class="step-no">01</span><span class="step-arrow">↗</span><h3>Get your template</h3><p>Once checkout is live, purchase the template and receive its Notion duplication link and the Getting Started guide.</p></article>
+        <article class="step-card reveal reveal-delay-1"><span class="step-no">02</span><span class="step-arrow">↗</span><h3>Duplicate into Notion</h3><p>Copy the template into your own Notion workspace. A Notion account is required.</p></article>
+        <article class="step-card reveal reveal-delay-2"><span class="step-no">03</span><span class="step-arrow">✓</span><h3>Start managing your work</h3><p>Add clients, update lead status, record conversations, and keep follow-ups and invoices visible.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="pricing">
+    <div class="wrap pricing-wrap">
+      <div class="pricing-copy reveal"><div class="eyebrow">Simple, one-time pricing</div><h2>A useful system.<br>No monthly bill.</h2><p>SoloFlow is planned as a one-time digital purchase. No recurring subscription and no team-seat pricing for the template.</p>
+        <div class="included-list"><span><i>✓</i>Complete Notion CRM template</span><span><i>✓</i>Client management database</span><span><i>✓</i>Lead and follow-up tracking</span><span><i>✓</i>Contact history management</span><span><i>✓</i>Invoice and payment tracking</span><span><i>✓</i>Dashboard and setup guide</span></div>
+      </div>
+      <div class="price-card reveal reveal-delay-2"><div class="price-card-top"><span>SoloFlow Notion CRM</span><span class="launch-pill">Planned launch price</span></div><div class="price-amount">$19 <small>USD · one-time</small></div><div class="price-sub">One purchase. No recurring template fee.</div><div class="price-divider"></div><ul><li>Full SoloFlow CRM workspace</li><li>Client database and lead-to-paid pipeline</li><li>Next-action and follow-up tracking</li><li>Contact history and invoice status</li><li>Weekly review view</li><li>English Getting Started guide</li></ul><a class="btn-primary" href="mailto:abhgell@gmail.com?subject=SoloFlow%20CRM%20launch%20access&body=Hi%20SoloFlow%2C%0A%0AI%27d%20like%20to%20hear%20when%20the%20SoloFlow%20CRM%20template%20is%20available.%0A%0AThank%20you.">Email me when it's ready <span aria-hidden="true">↗</span></a><p class="price-foot">The template is prepared; checkout is not active yet. This button opens your email app, and no payment is collected on this website.</p></div>
+    </div>
+  </section>
+
+  <section class="section section-paper" id="faq">
+    <div class="wrap"><div class="section-head reveal"><div class="eyebrow">Good to know</div><h2>Before you get started.</h2><p>A few practical details to help you decide whether SoloFlow fits the way you work.</p></div>
+      <div class="faq-wrap reveal">
+        <details class="faq-item"><summary>Is SoloFlow a standalone CRM app?</summary><p>No. SoloFlow is a Notion-based client-management template that you duplicate into your own Notion workspace. It is not a separate CRM software subscription.</p></details>
+        <details class="faq-item"><summary>Do I need a Notion account?</summary><p>Yes. A Notion account is required to duplicate and use the template. The template is designed to be used inside Notion.</p></details>
+        <details class="faq-item"><summary>Do I need technical skills?</summary><p>No. You can use the template through Notion. The included Getting Started guide will walk you through the initial setup.</p></details>
+        <details class="faq-item"><summary>Is there a monthly subscription?</summary><p>No monthly subscription is planned for the template. The planned price is US$19 as a one-time purchase.</p></details>
+        <details class="faq-item"><summary>Is SoloFlow designed for teams?</summary><p>It is designed for freelancers, independent consultants, solo business owners, and other people who manage multiple clients themselves.</p></details>
+        <details class="faq-item"><summary>Can I customize the template?</summary><p>Yes. You can adapt the databases, properties, and views to fit your own client workflow.</p></details>
+        <details class="faq-item"><summary>Does it send automatic email or SMS reminders?</summary><p>Follow-up dates are organized within Notion. Automatic email or SMS reminders are not included unless you configure a separate integration yourself.</p></details>
+        <details class="faq-item"><summary>How will I receive the product?</summary><p>Once checkout and delivery are configured, you will receive a digital Notion duplication link and the Getting Started guide after purchase. No physical product will be shipped.</p></details>
+        <details class="faq-item"><summary>Can I buy it today?</summary><p>Not yet. The website is in pre-launch and checkout is being configured. You can email us if you would like a launch update.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="final-cta"><h2>Keep your client work moving.</h2><p>One clear place for clients, follow-ups, contact history, and invoices.</p><a class="btn-light" href="mailto:abhgell@gmail.com?subject=SoloFlow%20CRM%20question">Talk to SoloFlow <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer class="wrap footer"><div class="footer-main"><div><a class="footer-brand" href="#top"><span class="brand-mark">S</span>SoloFlow</a><div class="footer-note">© 2026 SoloFlow. Made for independent work.</div></div><div class="footer-links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refunds.html">Refunds</a><a href="mailto:abhgell@gmail.com">Email</a></div></div></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview"><div class="lightbox-panel"><button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">×</button><img class="lightbox-image" id="lightboxImage" src="" alt=""><div class="lightbox-caption" id="lightboxCaption"></div></div></div>
+<script>
+(function(){
+  document.documentElement.classList.add('js-ready');
+  const menuToggle=document.getElementById('menuToggle');
+  const navLinks=document.getElementById('navLinks');
+  menuToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('is-open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false')}));
+  const tabs=[...document.querySelectorAll('.demo-tab')];
+  tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(t=>t.setAttribute('aria-selected',String(t===tab)));document.querySelectorAll('.demo-panel').forEach(p=>p.hidden=p.id!=='panel-'+tab.dataset.view)}));
+  const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage'),lightboxCaption=document.getElementById('lightboxCaption'),closeBtn=document.getElementById('lightboxClose');
+  let previousFocus=null;
+  function closeLightbox(){lightbox.classList.remove('is-open');lightboxImage.src='';document.body.style.overflow='';if(previousFocus)previousFocus.focus()}
+  function openLightbox(btn){previousFocus=btn;lightboxImage.src=btn.dataset.image;lightboxImage.alt=btn.dataset.caption||'SoloFlow workspace screenshot';lightboxCaption.textContent=btn.dataset.caption||'';lightbox.classList.add('is-open');document.body.style.overflow='hidden';closeBtn.focus()}
+  document.querySelectorAll('[data-image]').forEach(btn=>btn.addEventListener('click',()=>openLightbox(btn)));
+  document.querySelectorAll('.shot-card').forEach(card=>{const trigger=card.querySelector('[data-image]');card.setAttribute('role','button');card.setAttribute('tabindex','0');card.setAttribute('aria-label',trigger.getAttribute('aria-label'));card.addEventListener('click',e=>{if(!e.target.closest('.view-shot'))openLightbox(trigger)});card.addEventListener('keydown',e=>{if(e.target===card&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openLightbox(trigger)}})});
+  closeBtn.addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lightbox.classList.contains('is-open'))closeLightbox()});
+  const revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target)}}),{threshold:.12});revealEls.forEach(el=>io.observe(el))}else{revealEls.forEach(el=>el.classList.add('is-visible'))}
+})();
+</script>
+</body>
+</html>
